@@ -38,7 +38,7 @@ jobs:
           fetch-tags: true
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -127,7 +127,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -160,7 +160,7 @@ jobs:
         uses: actions/checkout@v7.0.0
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v5.5.0
+        uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: "21"
@@ -215,7 +215,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
@@ -302,7 +302,7 @@ jobs:
       # commits de release sur dev entreraient en conflit à la merge vers main.
       - name: Set up JDK 21
         if: github.ref == 'refs/heads/main'
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
